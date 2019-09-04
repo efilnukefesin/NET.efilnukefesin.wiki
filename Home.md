@@ -15,12 +15,12 @@ I'm (obviously) not a Java developer, but the concept of namespacing there sound
 
 Base namespace is therefore 'NET.efilnukefesin.' - sub namespaces follow the following pattern:
 
-- [NET.efilnukefesin.BaseClasses](./NET.efilnukefesin.BaseClasses.md): existential base classes like a base test class
-- [NET.efilnukefesin.Contracts](./NET.efilnukefesin.Contracts.md): Interfaces for the Implementations
-- [NET.efilnukefesin.Extensions](./NET.efilnukefesin.Extensions.md): either C# Extension Methods or Commands and stuff for WPF
-- [NET.efilnukefesin.Helpers](./NET.efilnukefesin.Helpers.md): some generic helpers, like Math Helper classes or Reflection sort of helpers
-- [NET.efilnukefesin.Implementations](./NET.efilnukefesin.Implementations.md): the interface implementations, like an IoC Manager class ;-)
-- [NET.efilnukefesin.Tests](./NET.efilnukefesin.Tests.md): Tests of some of the above - feel free to contribute ;-)
+- [NET.efilnukefesin.BaseClasses](./NET.efilnukefesin.BaseClasses): existential base classes like a base test class
+- [NET.efilnukefesin.Contracts](./NET.efilnukefesin.Contracts): Interfaces for the Implementations
+- [NET.efilnukefesin.Extensions](./NET.efilnukefesin.Extensions): either C# Extension Methods or Commands and stuff for WPF
+- [NET.efilnukefesin.Helpers](./NET.efilnukefesin.Helpers): some generic helpers, like Math Helper classes or Reflection sort of helpers
+- [NET.efilnukefesin.Implementations](./NET.efilnukefesin.Implementations): the interface implementations, like an IoC Manager class ;-)
+- [NET.efilnukefesin.Tests](./NET.efilnukefesin.Tests): Tests of some of the above - feel free to contribute ;-)
 
 These libraries try to follow one of the listed patterns:
 
